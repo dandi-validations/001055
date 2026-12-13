@@ -1,0 +1,31 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:04:00,769 [    INFO] Validating 5 files
+2026-12-13 04:04:08,386 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:04:08,432 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:04:08,712 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:04:08,755 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:04:09,015 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:04:09,637 [    INFO] [1/5] sub-Animal-1/sub-Animal-1_ses-21-to-37.nwb: OK
+2026-12-13 04:04:09,679 [    INFO] [2/5] sub-Animal-1/sub-Animal-1_ses-11-to-21.nwb: OK
+2026-12-13 04:04:09,939 [    INFO] [3/5] sub-Animal-2/sub-Animal-2_ses-38-to-42.nwb: OK
+2026-12-13 04:04:10,062 [    INFO] [4/5] sub-Animal-1/sub-Animal-1_ses-1-to-10.nwb: OK
+2026-12-13 04:04:10,501 [    INFO] [5/5] sub-Animal-2/sub-Animal-2_ses-43-to-47.nwb: OK
+2026-12-13 04:04:11,291 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 5
+By severity:
+  INFO: 5
+By validator:
+  dandi: 5
+By standard:
+  DANDI-LAYOUT: 5
+2026-12-13 04:04:11,291 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.03.58Z-3891.log
+2026-12-13 04:04:11,965 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.04.11Z-6234.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
